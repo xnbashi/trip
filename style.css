@@ -1,0 +1,555 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', Arial, sans-serif;
+    background-color: #FFFFFF;
+    color: #2D2D2D;
+    line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-weight: 600;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+header {
+    background-color: #FFFFFF;
+    padding: 20px;
+    border-bottom: 1px solid #EEEEEE;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #2D2D2D;
+    text-decoration: none;
+    transition: 0.4s;
+}
+
+.logo:hover {
+    color: #FF6B6B;
+}
+
+.nav-menu {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.nav-menu a {
+    color: #666666;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.9rem;
+    transition: 0.4s;
+}
+
+.nav-menu a:hover {
+    color: #FF6B6B;
+}
+
+.nav-menu a.active {
+    color: #FF6B6B;
+    font-weight: 600;
+}
+
+.hero {
+    background-color: #FFF5F5;
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.hero-badge {
+    display: inline-block;
+    color: #FF6B6B;
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    border: 2px solid #FF6B6B;
+    padding: 6px 18px;
+    border-radius: 50px;
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+    color: #2D2D2D;
+    line-height: 1.15;
+    margin-bottom: 16px;
+}
+
+.hero h1 .gold {
+    color: #FF6B6B;
+    font-style: italic;
+}
+
+.hero-subtitle {
+    font-size: 1.1rem;
+    color: #777777;
+    margin-bottom: 32px;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.btn-gold {
+    display: inline-block;
+    background-color: #FF6B6B;
+    color: #FFFFFF;
+    padding: 14px 36px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: 0.4s;
+}
+
+.btn-gold:hover {
+    background-color: #E55A5A;
+}
+
+.intro {
+    padding: 80px 0;
+}
+
+.intro-text {
+    max-width: 650px;
+    margin: auto;
+    text-align: center;
+}
+
+.intro-text h2 {
+    font-size: 2rem;
+    color: #2D2D2D;
+    margin-bottom: 20px;
+}
+
+.intro-paragraph {
+    font-size: 1rem;
+    color: #666666;
+    margin-bottom: 14px;
+    line-height: 1.8;
+}
+
+.benefits {
+    padding: 80px 0;
+    background-color: #FFFAFA;
+}
+
+.benefits-title {
+    text-align: center;
+    font-size: 2rem;
+    color: #2D2D2D;
+    margin-bottom: 45px;
+}
+
+.benefits-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    justify-content: center;
+}
+
+.benefit-card {
+    background-color: #FFFFFF;
+    padding: 35px 28px;
+    width: 290px;
+    text-align: center;
+    border-radius: 12px;
+    border: 1px solid #F0F0F0;
+}
+
+.benefit-icon {
+    font-size: 2.2rem;
+    margin-bottom: 16px;
+}
+
+.benefit-card h3 {
+    font-size: 1.2rem;
+    color: #2D2D2D;
+    margin-bottom: 10px;
+}
+
+.benefit-card p {
+    font-size: 0.9rem;
+    color: #888888;
+    line-height: 1.7;
+}
+
+.destinations {
+    padding: 80px 0;
+}
+
+.destinations-title {
+    text-align: center;
+    font-size: 2rem;
+    color: #2D2D2D;
+    margin-bottom: 8px;
+}
+
+.destinations-subtitle {
+    text-align: center;
+    max-width: 500px;
+    margin: 0 auto 50px;
+    color: #888888;
+    font-size: 0.95rem;
+}
+
+.destinations-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    justify-content: center;
+}
+
+.destination-card {
+    width: 230px;
+    background-color: #FFFFFF;
+    border-radius: 14px;
+    overflow: hidden;
+    border: 1px solid #F0F0F0;
+    text-decoration: none;
+    color: inherit;
+}
+
+.card-image {
+    height: 160px;
+    background-size: cover;
+    background-position: center;
+}
+
+.card-italy {
+    background-image: url('https://avatars.mds.yandex.net/get-entity_search/7751290/1131849986/S600xU_2x');
+}
+
+.card-japan {
+    background-image: url('https://otdixai.ru/wp-content/uploads/2023/11/1576025496_19-361.jpg');
+}
+
+.card-turkey {
+    background-image: url('https://imageio.forbes.com/specials-images/imageserve/6788221e2a98cdbb0b84f0e0/0x0.jpg');
+}
+
+.card-indonesia {
+    background-image: url('https://avatars.mds.yandex.net/i?id=5021b5cb4e41a810312b58cd0b4d62b0_l-8963933-images-thumbs&n=13');
+}
+
+.card-info {
+    padding: 18px;
+    text-align: center;
+}
+
+.card-info h3 {
+    font-size: 1.2rem;
+    color: #2D2D2D;
+    margin-bottom: 4px;
+}
+
+.card-tagline {
+    font-size: 0.8rem;
+    color: #FF6B6B;
+    font-style: italic;
+    margin-bottom: 10px;
+}
+
+.card-description {
+    font-size: 0.8rem;
+    color: #888888;
+    line-height: 1.6;
+    margin-bottom: 12px;
+}
+
+.btn-card {
+    display: inline-block;
+    color: #FF6B6B;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.82rem;
+    border: 2px solid #FF6B6B;
+    padding: 6px 16px;
+    border-radius: 50px;
+    transition: 0.4s;
+}
+
+.btn-card:hover {
+    background-color: #FF6B6B;
+    color: #FFFFFF;
+}
+
+.tips {
+    padding: 80px 0;
+    background-color: #FFFAFA;
+}
+
+.tips h2 {
+    text-align: center;
+    font-size: 2rem;
+    color: #2D2D2D;
+    margin-bottom: 40px;
+}
+
+.tips-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.tip-item {
+    background-color: #FFFFFF;
+    padding: 25px 22px;
+    width: 300px;
+    border-radius: 10px;
+    border: 1px solid #F0F0F0;
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+}
+
+.tip-number {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #FF6B6B;
+}
+
+.tip-text h4 {
+    font-size: 1rem;
+    color: #2D2D2D;
+    margin-bottom: 6px;
+}
+
+.tip-text p {
+    font-size: 0.85rem;
+    color: #888888;
+    line-height: 1.6;
+}
+
+.quote-section {
+    padding: 80px 0;
+    background-color: #2D2D2D;
+    text-align: center;
+}
+
+.quote-section blockquote p {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 1.5rem;
+    color: #FFFFFF;
+    font-style: italic;
+    line-height: 1.5;
+    margin-bottom: 14px;
+}
+
+.quote-section blockquote cite {
+    font-family: 'Inter', Arial, sans-serif;
+    font-size: 0.85rem;
+    color: #FF6B6B;
+}
+
+footer {
+    background-color: #F8F8F8;
+    padding: 50px 0 25px;
+    border-top: 1px solid #EEEEEE;
+}
+
+.footer-columns {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 35px;
+    justify-content: space-between;
+    margin-bottom: 35px;
+}
+
+.footer-col {
+    min-width: 160px;
+}
+
+.footer-brand {
+    max-width: 260px;
+}
+
+.footer-col h4 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 1.1rem;
+    color: #2D2D2D;
+    margin-bottom: 10px;
+}
+
+.footer-col h5 {
+    font-size: 0.8rem;
+    color: #2D2D2D;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+}
+
+.footer-col p {
+    font-size: 0.83rem;
+    color: #888888;
+    line-height: 1.7;
+}
+
+.footer-col ul {
+    list-style: none;
+}
+
+.footer-col ul li {
+    margin-bottom: 7px;
+}
+
+.footer-col ul li a {
+    color: #888888;
+    text-decoration: none;
+    font-size: 0.85rem;
+    transition: 0.4s;
+}
+
+.footer-col ul li a:hover {
+    color: #FF6B6B;
+}
+
+.subscribe-form {
+    display: flex;
+    gap: 6px;
+    margin-top: 10px;
+}
+
+.subscribe-form input {
+    padding: 10px 12px;
+    border: 1px solid #E0E0E0;
+    border-radius: 6px;
+    font-size: 0.83rem;
+    font-family: 'Inter', Arial, sans-serif;
+    min-width: 140px;
+}
+
+.subscribe-form button {
+    padding: 10px 16px;
+    background-color: #FF6B6B;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.83rem;
+    font-family: 'Inter', Arial, sans-serif;
+    transition: 0.4s;
+}
+
+.subscribe-form button:hover {
+    background-color: #E55A5A;
+}
+
+.footer-bottom {
+    border-top: 1px solid #EEEEEE;
+    padding-top: 18px;
+    text-align: center;
+}
+
+.footer-bottom p {
+    font-size: 0.78rem;
+    color: #AAAAAA;
+    margin-bottom: 3px;
+}
+
+.footer-wish {
+    color: #FF6B6B ;
+    font-size: 0.83rem;
+}
+
+@media (max-width: 900px) {
+    .benefit-card {
+        width: 45%;
+    }
+    .destination-card {
+        width: 45%;
+    }
+    .tip-item {
+        width: 45%;
+    }
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 10px;
+        padding: 16px;
+        text-align: center;
+        background-color: #2D2D2D;
+    }
+    .logo {
+        color: #FFFFFF;
+        font-size: 1.3rem;
+    }
+    .nav-menu {
+        justify-content: center;
+        gap: 14px;
+    }
+    .nav-menu a {
+        color: rgba(255, 255, 255, 0.7);
+        font-size: 0.8rem;
+    }
+    .nav-menu a:hover,
+    .nav-menu a.active {
+        color: #FF6B6B;
+    }
+    .hero {
+        background-color: #3D3D3D;
+        padding: 60px 16px;
+    }
+    .hero h1 {
+        font-size: 2rem;
+        color: #FFFFFF;
+    }
+    .hero-subtitle {
+        font-size: 0.9rem;
+        color: rgba(255, 255, 255, 0.6);
+    }
+    .benefits-grid {
+        flex-direction: column;
+        align-items: center;
+    }
+    .benefit-card {
+        width: 100%;
+    }
+    .destinations-grid {
+        flex-direction: column;
+        align-items: center;
+    }
+    .destination-card {
+        width: 100%;
+    }
+    .tips-grid {
+        flex-direction: column;
+        align-items: center;
+    }
+    .tip-item {
+        width: 100%;
+    }
+    .footer-columns {
+        flex-direction: column;
+    }
+    .footer-col {
+        min-width: 100%;
+    }
+    .subscribe-form {
+        flex-direction: column;
+    }
+}
